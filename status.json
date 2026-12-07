@@ -1,0 +1,52 @@
+{
+  "departments": [
+    {
+      "id": "chansan",
+      "state": "idle",
+      "task": "",
+      "updated_at": "2026-12-08T05:40:11+09:00"
+    },
+    {
+      "id": "x",
+      "state": "idle",
+      "task": "",
+      "updated_at": "2026-12-08T05:40:11+09:00"
+    },
+    {
+      "id": "note",
+      "state": "idle",
+      "task": "",
+      "updated_at": "2026-12-08T05:40:11+09:00"
+    },
+    {
+      "id": "school",
+      "state": "idle",
+      "task": "",
+      "updated_at": "2026-12-08T05:40:11+09:00"
+    },
+    {
+      "id": "web",
+      "state": "idle",
+      "task": "",
+      "updated_at": "2026-12-08T05:40:11+09:00"
+    },
+    {
+      "id": "app",
+      "state": "idle",
+      "task": "",
+      "updated_at": "2026-12-08T05:40:11+09:00"
+    },
+    {
+      "id": "azumanoma",
+      "state": "idle",
+      "task": "",
+      "updated_at": "2026-12-08T05:40:11+09:00"
+    },
+    {
+      "id": "youtube",
+      "state": "idle",
+      "task": "",
+      "updated_at": "2026-12-08T05:40:11+09:00"
+    }
+  ]
+}
