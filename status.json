@@ -8,9 +8,9 @@
     },
     {
       "id": "x",
-      "state": "working",
-      "task": "同時書き込みテストX",
-      "updated_at": "2026-12-08T05:52:32+09:00"
+      "state": "idle",
+      "task": "",
+      "updated_at": "2026-12-08T05:52:42+09:00"
     },
     {
       "id": "note",
