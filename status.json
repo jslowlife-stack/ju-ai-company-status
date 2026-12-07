@@ -26,9 +26,9 @@
     },
     {
       "id": "web",
-      "state": "idle",
-      "task": "",
-      "updated_at": "2026-12-08T05:40:11+09:00"
+      "state": "working",
+      "task": "状態リポのテスト",
+      "updated_at": "2026-12-08T05:45:46+09:00"
     },
     {
       "id": "app",
