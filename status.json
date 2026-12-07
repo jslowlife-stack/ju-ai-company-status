@@ -26,9 +26,9 @@
     },
     {
       "id": "web",
-      "state": "idle",
-      "task": "",
-      "updated_at": "2026-12-08T05:52:22+09:00"
+      "state": "working",
+      "task": "管理画面の公開",
+      "updated_at": "2026-12-08T08:17:21+09:00"
     },
     {
       "id": "app",
