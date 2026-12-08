@@ -20,9 +20,9 @@
     },
     {
       "id": "school",
-      "state": "working",
+      "state": "done",
       "task": "画像生成の準備",
-      "updated_at": "2026-12-08T23:29:04+09:00"
+      "updated_at": "2026-12-08T23:29:40+09:00"
     },
     {
       "id": "web",
