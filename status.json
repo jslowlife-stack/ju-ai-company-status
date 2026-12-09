@@ -32,9 +32,9 @@
     },
     {
       "id": "app",
-      "state": "idle",
-      "task": "",
-      "updated_at": "2026-12-08T05:40:11+09:00"
+      "state": "working",
+      "task": "本宮山アプリMVP",
+      "updated_at": "2026-12-09T20:37:49+09:00"
     },
     {
       "id": "azumanoma",
