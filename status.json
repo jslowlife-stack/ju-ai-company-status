@@ -14,9 +14,9 @@
     },
     {
       "id": "note",
-      "state": "idle",
-      "task": "",
-      "updated_at": "2026-12-08T05:52:44+09:00"
+      "state": "working",
+      "task": "note記事の下書き",
+      "updated_at": "2026-12-09T20:33:56+09:00"
     },
     {
       "id": "school",
