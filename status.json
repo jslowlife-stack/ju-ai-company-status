@@ -26,9 +26,9 @@
     },
     {
       "id": "web",
-      "state": "working",
+      "state": "done",
       "task": "新サイトのプレビュー作成",
-      "updated_at": "2026-12-10T18:01:38+09:00"
+      "updated_at": "2026-12-10T18:21:52+09:00"
     },
     {
       "id": "app",
