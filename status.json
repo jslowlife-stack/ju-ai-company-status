@@ -2,9 +2,9 @@
   "departments": [
     {
       "id": "chansan",
-      "state": "done",
-      "task": "神社図鑑のデータ作成",
-      "updated_at": "2026-12-11T18:08:34+09:00"
+      "state": "working",
+      "task": "神社10社の写真取得と組込",
+      "updated_at": "2026-12-11T18:56:02+09:00"
     },
     {
       "id": "x",
