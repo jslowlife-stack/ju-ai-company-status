@@ -2,9 +2,9 @@
   "departments": [
     {
       "id": "chansan",
-      "state": "working",
+      "state": "done",
       "task": "中高年サークル調査",
-      "updated_at": "2026-12-11T08:55:50+09:00"
+      "updated_at": "2026-12-11T16:37:02+09:00"
     },
     {
       "id": "x",
