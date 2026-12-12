@@ -60,7 +60,7 @@
       "dept": "chansan",
       "state": "working",
       "started_at": "2026-12-12T22:22:58+09:00",
-      "updated_at": "2026-12-12T22:23:03+09:00",
+      "updated_at": "2026-12-12T22:23:25+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
@@ -84,15 +84,15 @@
         },
         {
           "label": "公開サイトへデプロイ",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-12T22:23:03+09:00"
+          "state": "done",
+          "detail": "Netlifyに公開、HTTP 200とnoindexを確認",
+          "updated_at": "2026-12-12T22:23:25+09:00"
         },
         {
           "label": "表示確認",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-12T22:23:25+09:00"
         }
       ]
     }
