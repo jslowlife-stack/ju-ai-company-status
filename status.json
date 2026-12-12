@@ -2,9 +2,9 @@
   "departments": [
     {
       "id": "chansan",
-      "state": "done",
-      "task": "神社神話サイトOGP整備",
-      "updated_at": "2026-12-12T21:23:15+09:00"
+      "state": "working",
+      "task": "AI司令室ダッシュボード実装",
+      "updated_at": "2026-12-12T22:14:33+09:00"
     },
     {
       "id": "x",
