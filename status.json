@@ -60,7 +60,7 @@
       "dept": "chansan",
       "state": "working",
       "started_at": "2026-12-12T22:22:58+09:00",
-      "updated_at": "2026-12-12T22:23:00+09:00",
+      "updated_at": "2026-12-12T22:23:02+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
@@ -72,15 +72,15 @@
         },
         {
           "label": "記録スクリプト作成",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-12T22:23:00+09:00"
+          "state": "done",
+          "detail": "job-status.sh 追加、status.sh は互換のまま修正",
+          "updated_at": "2026-12-12T22:23:02+09:00"
         },
         {
           "label": "ダッシュボード画面作成",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-12T22:23:02+09:00"
         },
         {
           "label": "公開サイトへデプロイ",
