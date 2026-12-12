@@ -60,7 +60,7 @@
       "dept": "chansan",
       "state": "working",
       "started_at": "2026-12-12T22:22:58+09:00",
-      "updated_at": "2026-12-12T22:23:25+09:00",
+      "updated_at": "2026-12-12T22:24:04+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
@@ -90,9 +90,9 @@
         },
         {
           "label": "表示確認",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-12T22:23:25+09:00"
+          "state": "done",
+          "detail": "PC・スマホ幅で実データ表示を確認",
+          "updated_at": "2026-12-12T22:24:04+09:00"
         }
       ]
     }
