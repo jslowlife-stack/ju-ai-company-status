@@ -60,7 +60,7 @@
       "dept": "chansan",
       "state": "working",
       "started_at": "2026-12-12T22:22:58+09:00",
-      "updated_at": "2026-12-12T22:23:02+09:00",
+      "updated_at": "2026-12-12T22:23:03+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
@@ -78,15 +78,15 @@
         },
         {
           "label": "ダッシュボード画面作成",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-12T22:23:02+09:00"
+          "state": "done",
+          "detail": "Cursor風ダークの画面、PC・スマホ対応",
+          "updated_at": "2026-12-12T22:23:03+09:00"
         },
         {
           "label": "公開サイトへデプロイ",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-12T22:23:03+09:00"
         },
         {
           "label": "表示確認",
