@@ -58,11 +58,11 @@
       "title": "AI司令室ダッシュボードの実装",
       "summary": "Grok Bot・Claude Code・Codexの稼働と指示フローを1画面で見られる公開ダッシュボードを作る",
       "dept": "chansan",
-      "state": "working",
+      "state": "done",
       "started_at": "2026-12-12T22:22:58+09:00",
-      "updated_at": "2026-12-12T22:24:04+09:00",
-      "finished_at": "",
-      "result": "",
+      "updated_at": "2026-12-12T22:24:06+09:00",
+      "finished_at": "2026-12-12T22:24:06+09:00",
+      "result": "ju-ai-command.netlify.app に公開、jobs記録の流れを実地検証",
       "steps": [
         {
           "label": "既存の管理画面を調査",
