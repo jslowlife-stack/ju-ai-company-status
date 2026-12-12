@@ -60,21 +60,21 @@
       "dept": "chansan",
       "state": "working",
       "started_at": "2026-12-12T22:22:35+09:00",
-      "updated_at": "2026-12-12T22:22:35+09:00",
+      "updated_at": "2026-12-12T22:22:37+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
         {
           "label": "既存の管理画面を調査",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-12T22:22:35+09:00"
+          "state": "done",
+          "detail": "既存ファイルと公開リポを確認",
+          "updated_at": "2026-12-12T22:22:37+09:00"
         },
         {
           "label": "記録スクリプト作成",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-12T22:22:37+09:00"
         },
         {
           "label": "ダッシュボード画面作成",
