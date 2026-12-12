@@ -2,9 +2,9 @@
   "departments": [
     {
       "id": "chansan",
-      "state": "done",
-      "task": "神話物語サイト(ヤマタノオロチ)試作",
-      "updated_at": "2026-12-11T20:24:20+09:00"
+      "state": "working",
+      "task": "オナホサイトv4試作作成",
+      "updated_at": "2026-12-12T17:00:14+09:00"
     },
     {
       "id": "x",
