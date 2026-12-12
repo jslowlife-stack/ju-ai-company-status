@@ -54,39 +54,39 @@
       "id": "ai-command-dashboard",
       "engine": "claude",
       "commander": "チャンサン",
-      "project": "じゅのAI会社管理画面",
+      "project": "AI会社管理画面",
       "title": "AI司令室ダッシュボードの実装",
       "summary": "Grok Bot・Claude Code・Codexの稼働と指示フローを1画面で見られる公開ダッシュボードを作る",
       "dept": "chansan",
       "state": "working",
-      "started_at": "2026-12-12T22:22:35+09:00",
-      "updated_at": "2026-12-12T22:22:40+09:00",
+      "started_at": "2026-12-12T22:22:58+09:00",
+      "updated_at": "2026-12-12T22:22:58+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
         {
           "label": "既存の管理画面を調査",
-          "state": "done",
-          "detail": "既存ファイルと公開リポを確認",
-          "updated_at": "2026-12-12T22:22:37+09:00"
+          "state": "working",
+          "detail": "",
+          "updated_at": "2026-12-12T22:22:58+09:00"
         },
         {
           "label": "記録スクリプト作成",
-          "state": "done",
-          "detail": "job-status.sh 追加、status.sh は互換のまま修正",
-          "updated_at": "2026-12-12T22:22:39+09:00"
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
         },
         {
           "label": "ダッシュボード画面作成",
-          "state": "done",
-          "detail": "Cursor風ダークの画面、PC・スマホ対応",
-          "updated_at": "2026-12-12T22:22:40+09:00"
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
         },
         {
           "label": "公開サイトへデプロイ",
-          "state": "working",
+          "state": "waiting",
           "detail": "",
-          "updated_at": "2026-12-12T22:22:40+09:00"
+          "updated_at": ""
         },
         {
           "label": "表示確認",
