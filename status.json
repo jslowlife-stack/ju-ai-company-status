@@ -2,9 +2,9 @@
   "departments": [
     {
       "id": "chansan",
-      "state": "done",
-      "task": "TAMAKI-LABにサイト追記",
-      "updated_at": "2026-12-12T17:32:21+09:00"
+      "state": "working",
+      "task": "神社神話サイトOGP整備",
+      "updated_at": "2026-12-12T21:20:35+09:00"
     },
     {
       "id": "x",
