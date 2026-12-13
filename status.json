@@ -51,6 +51,46 @@
   ],
   "jobs": [
     {
+      "id": "design-research-1213",
+      "engine": "claude",
+      "commander": "チャンサン",
+      "project": "デザイン研究",
+      "title": "世界のWebデザイン研究: クリーンな白ベースと余白設計",
+      "summary": "優良サイト3-5件を分析しノート化",
+      "dept": "",
+      "state": "working",
+      "started_at": "2026-12-13T10:08:12+09:00",
+      "updated_at": "2026-12-13T10:08:12+09:00",
+      "finished_at": "",
+      "result": "",
+      "steps": [
+        {
+          "label": "テーマ決定",
+          "state": "working",
+          "detail": "",
+          "updated_at": "2026-12-13T10:08:12+09:00"
+        },
+        {
+          "label": "調査・分析",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "ノート保存",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "INDEX更新",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        }
+      ]
+    },
+    {
       "id": "ai-command-dashboard",
       "engine": "claude",
       "commander": "チャンサン",
