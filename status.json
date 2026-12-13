@@ -8,9 +8,9 @@
     },
     {
       "id": "x",
-      "state": "idle",
-      "task": "",
-      "updated_at": "2026-12-08T05:52:42+09:00"
+      "state": "working",
+      "task": "4コマ漫画の試作",
+      "updated_at": "2026-12-13T10:38:37+09:00"
     },
     {
       "id": "note",
