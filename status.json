@@ -2,9 +2,9 @@
   "departments": [
     {
       "id": "chansan",
-      "state": "working",
+      "state": "done",
       "task": "AI動画練習",
-      "updated_at": "2026-12-14T20:52:46+09:00"
+      "updated_at": "2026-12-14T21:17:46+09:00"
     },
     {
       "id": "x",
