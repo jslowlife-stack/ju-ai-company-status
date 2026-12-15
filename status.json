@@ -26,9 +26,9 @@
     },
     {
       "id": "web",
-      "state": "done",
-      "task": "オナホインデックス確認用公開",
-      "updated_at": "2026-12-13T11:43:15+09:00"
+      "state": "working",
+      "task": "Search Console確認タグ追加",
+      "updated_at": "2026-12-15T14:32:11+09:00"
     },
     {
       "id": "app",
