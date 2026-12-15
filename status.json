@@ -32,9 +32,9 @@
     },
     {
       "id": "app",
-      "state": "done",
-      "task": "本宮山ストア準備",
-      "updated_at": "2026-12-15T18:55:25+09:00"
+      "state": "working",
+      "task": "本宮山アプリ実装",
+      "updated_at": "2026-12-15T18:58:02+09:00"
     },
     {
       "id": "azumanoma",
