@@ -60,21 +60,21 @@
       "dept": "",
       "state": "working",
       "started_at": "2026-12-19T10:18:19+09:00",
-      "updated_at": "2026-12-19T10:18:19+09:00",
+      "updated_at": "2026-12-19T10:20:57+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
         {
           "label": "カリキュラム作成と歴史背景",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-19T10:18:19+09:00"
+          "state": "done",
+          "detail": "カリキュラムと第1部完了",
+          "updated_at": "2026-12-19T10:20:57+09:00"
         },
         {
           "label": "実在事例と情報設計",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-19T10:20:57+09:00"
         },
         {
           "label": "実装の型と失敗集",
