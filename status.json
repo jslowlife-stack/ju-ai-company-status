@@ -51,6 +51,58 @@
   ],
   "jobs": [
     {
+      "id": "design-research-20261219-codex",
+      "engine": "gpt",
+      "commander": "チャンサン",
+      "project": "デザイン研究",
+      "title": "Webデザイン研究（ベントーグリッド深掘り・実装検証）",
+      "summary": "カリキュラム作成、ベントーグリッドの歴史・事例・実装コード研究、サンプルページとギャラリー制作",
+      "dept": "",
+      "state": "working",
+      "started_at": "2026-12-19T10:18:19+09:00",
+      "updated_at": "2026-12-19T10:18:19+09:00",
+      "finished_at": "",
+      "result": "",
+      "steps": [
+        {
+          "label": "カリキュラム作成と歴史背景",
+          "state": "working",
+          "detail": "",
+          "updated_at": "2026-12-19T10:18:19+09:00"
+        },
+        {
+          "label": "実在事例と情報設計",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "実装の型と失敗集",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "サンプルページ制作",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "別案とギャラリー整備",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "総点検とINDEX更新",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        }
+      ]
+    },
+    {
       "id": "design-research-1213",
       "engine": "claude",
       "commander": "チャンサン",
