@@ -60,7 +60,7 @@
       "dept": "",
       "state": "working",
       "started_at": "2026-12-19T10:18:19+09:00",
-      "updated_at": "2026-12-19T10:25:11+09:00",
+      "updated_at": "2026-12-19T10:27:50+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
@@ -84,15 +84,15 @@
         },
         {
           "label": "サンプルページ制作",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-19T10:25:11+09:00"
+          "state": "done",
+          "detail": "メイン案（ダークUI）制作完了",
+          "updated_at": "2026-12-19T10:27:50+09:00"
         },
         {
           "label": "別案とギャラリー整備",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-19T10:27:50+09:00"
         },
         {
           "label": "総点検とINDEX更新",
