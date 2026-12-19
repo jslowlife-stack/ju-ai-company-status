@@ -60,7 +60,7 @@
       "dept": "",
       "state": "working",
       "started_at": "2026-12-19T10:18:19+09:00",
-      "updated_at": "2026-12-19T10:20:57+09:00",
+      "updated_at": "2026-12-19T10:23:04+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
@@ -72,15 +72,15 @@
         },
         {
           "label": "実在事例と情報設計",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-19T10:20:57+09:00"
+          "state": "done",
+          "detail": "実在7事例と情報設計ルール完了",
+          "updated_at": "2026-12-19T10:23:04+09:00"
         },
         {
           "label": "実装の型と失敗集",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-19T10:23:04+09:00"
         },
         {
           "label": "サンプルページ制作",
