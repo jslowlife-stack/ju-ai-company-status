@@ -60,7 +60,7 @@
       "dept": "",
       "state": "working",
       "started_at": "2026-12-20T10:13:04+09:00",
-      "updated_at": "2026-12-20T10:16:44+09:00",
+      "updated_at": "2026-12-20T10:21:20+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
@@ -72,15 +72,15 @@
         },
         {
           "label": "実在サイト分析",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-20T10:16:44+09:00"
+          "state": "done",
+          "detail": "第2部（実在サイト分析と比較表）を追記完了",
+          "updated_at": "2026-12-20T10:21:20+09:00"
         },
         {
           "label": "現代化・CSSの型・失敗例",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-20T10:21:20+09:00"
         },
         {
           "label": "HTMLサンプル案1制作",
