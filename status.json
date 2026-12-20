@@ -60,7 +60,7 @@
       "dept": "",
       "state": "working",
       "started_at": "2026-12-20T10:13:04+09:00",
-      "updated_at": "2026-12-20T10:34:27+09:00",
+      "updated_at": "2026-12-20T10:36:15+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
@@ -96,9 +96,9 @@
         },
         {
           "label": "ギャラリー・INDEX・CURRICULUM更新",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-20T10:34:27+09:00"
+          "state": "done",
+          "detail": "ギャラリー・INDEX・CURRICULUM更新と最終監査完了。追加で第4部（業種別応用＋3案レビュー）を執筆中",
+          "updated_at": "2026-12-20T10:36:15+09:00"
         }
       ]
     },
