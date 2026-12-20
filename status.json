@@ -60,21 +60,21 @@
       "dept": "",
       "state": "working",
       "started_at": "2026-12-20T10:13:04+09:00",
-      "updated_at": "2026-12-20T10:13:04+09:00",
+      "updated_at": "2026-12-20T10:16:44+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
         {
           "label": "歴史と構造の深掘り",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-20T10:13:04+09:00"
+          "state": "done",
+          "detail": "第1部（歴史・背景・7大原則）を保存完了",
+          "updated_at": "2026-12-20T10:16:44+09:00"
         },
         {
           "label": "実在サイト分析",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-20T10:16:44+09:00"
         },
         {
           "label": "現代化・CSSの型・失敗例",
