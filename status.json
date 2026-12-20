@@ -51,6 +51,58 @@
   ],
   "jobs": [
     {
+      "id": "design-research-2026-12-20-claude",
+      "engine": "claude",
+      "commander": "チャンサン",
+      "project": "デザイン研究",
+      "title": "スイス／タイポグラフィ中心の深掘り研究とサンプル制作",
+      "summary": "単元06（スイス／タイポグラフィ中心）の多周回リサーチと紹介ページ3案の制作",
+      "dept": "",
+      "state": "working",
+      "started_at": "2026-12-20T10:13:04+09:00",
+      "updated_at": "2026-12-20T10:13:04+09:00",
+      "finished_at": "",
+      "result": "",
+      "steps": [
+        {
+          "label": "歴史と構造の深掘り",
+          "state": "working",
+          "detail": "",
+          "updated_at": "2026-12-20T10:13:04+09:00"
+        },
+        {
+          "label": "実在サイト分析",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "現代化・CSSの型・失敗例",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "HTMLサンプル案1制作",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "HTMLサンプル案2・3制作",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "ギャラリー・INDEX・CURRICULUM更新",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        }
+      ]
+    },
+    {
       "id": "design-research-20261219-codex",
       "engine": "gpt",
       "commander": "チャンサン",
