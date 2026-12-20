@@ -60,7 +60,7 @@
       "dept": "",
       "state": "working",
       "started_at": "2026-12-20T10:13:04+09:00",
-      "updated_at": "2026-12-20T10:31:14+09:00",
+      "updated_at": "2026-12-20T10:34:27+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
@@ -90,15 +90,15 @@
         },
         {
           "label": "HTMLサンプル案2・3制作",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-20T10:31:14+09:00"
+          "state": "done",
+          "detail": "案2（swiss-white.html）と案3（mono-index.html）を制作完了",
+          "updated_at": "2026-12-20T10:34:27+09:00"
         },
         {
           "label": "ギャラリー・INDEX・CURRICULUM更新",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-20T10:34:27+09:00"
         }
       ]
     },
