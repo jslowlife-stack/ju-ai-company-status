@@ -51,6 +51,58 @@
   ],
   "jobs": [
     {
+      "id": "codex-design-20261226",
+      "engine": "gpt",
+      "commander": "チャンサン",
+      "project": "デザイン研究",
+      "title": "単元14 モーション・スクロール演出の深掘り研究とサンプル制作",
+      "summary": "",
+      "dept": "",
+      "state": "working",
+      "started_at": "2026-12-26T10:13:08+09:00",
+      "updated_at": "2026-12-26T10:13:08+09:00",
+      "finished_at": "",
+      "result": "",
+      "steps": [
+        {
+          "label": "第1周:歴史と設計原理",
+          "state": "working",
+          "detail": "",
+          "updated_at": "2026-12-26T10:13:08+09:00"
+        },
+        {
+          "label": "第2周:実在サイト分析",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "第3周:実装CSS・JSの型",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "第4周:ノート統合とメイン制作",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "第5周:別案2枚制作",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "第6周:品質検証と台帳更新",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        }
+      ]
+    },
+    {
       "id": "design-research-20261226",
       "engine": "grok",
       "commander": "チャンサン",
