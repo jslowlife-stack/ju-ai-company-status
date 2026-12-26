@@ -60,7 +60,7 @@
       "dept": "",
       "state": "working",
       "started_at": "2026-12-26T10:13:08+09:00",
-      "updated_at": "2026-12-26T10:16:03+09:00",
+      "updated_at": "2026-12-26T10:19:26+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
@@ -72,15 +72,15 @@
         },
         {
           "label": "第2周:実在サイト分析",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-26T10:16:03+09:00"
+          "state": "done",
+          "detail": "第2部 実在サイト6件の比較分析を作成",
+          "updated_at": "2026-12-26T10:19:26+09:00"
         },
         {
           "label": "第3周:実装CSS・JSの型",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-26T10:19:26+09:00"
         },
         {
           "label": "第4周:ノート統合とメイン制作",
