@@ -58,29 +58,29 @@
       "title": "シャープなモダンダークUI研究",
       "summary": "余り枠で世界の優れたモダンダークUI事例を調査・蓄積",
       "dept": "chansan",
-      "state": "working",
+      "state": "done",
       "started_at": "2026-12-26T09:24:31+09:00",
-      "updated_at": "2026-12-26T09:24:31+09:00",
-      "finished_at": "",
-      "result": "",
+      "updated_at": "2026-12-26T09:25:45+09:00",
+      "finished_at": "2026-12-26T09:25:45+09:00",
+      "result": "モダンダークUI4事例（Linear/Vercel/Raycast/Supabase）を調査しノート保存・INDEX更新完了",
       "steps": [
         {
           "label": "事例調査",
-          "state": "working",
+          "state": "done",
           "detail": "",
-          "updated_at": "2026-12-26T09:24:31+09:00"
+          "updated_at": "2026-12-26T09:25:45+09:00"
         },
         {
           "label": "知見整理",
-          "state": "waiting",
+          "state": "done",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-26T09:25:45+09:00"
         },
         {
           "label": "ノート保存",
-          "state": "waiting",
+          "state": "done",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-26T09:25:45+09:00"
         }
       ]
     },
