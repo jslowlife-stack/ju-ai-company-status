@@ -51,6 +51,40 @@
   ],
   "jobs": [
     {
+      "id": "design-research-20261226",
+      "engine": "grok",
+      "commander": "チャンサン",
+      "project": "デザイン研究",
+      "title": "シャープなモダンダークUI研究",
+      "summary": "余り枠で世界の優れたモダンダークUI事例を調査・蓄積",
+      "dept": "chansan",
+      "state": "working",
+      "started_at": "2026-12-26T09:24:31+09:00",
+      "updated_at": "2026-12-26T09:24:31+09:00",
+      "finished_at": "",
+      "result": "",
+      "steps": [
+        {
+          "label": "事例調査",
+          "state": "working",
+          "detail": "",
+          "updated_at": "2026-12-26T09:24:31+09:00"
+        },
+        {
+          "label": "知見整理",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "ノート保存",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        }
+      ]
+    },
+    {
       "id": "design-research-2026-12-20-claude",
       "engine": "claude",
       "commander": "チャンサン",
