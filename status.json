@@ -60,7 +60,7 @@
       "dept": "",
       "state": "working",
       "started_at": "2026-12-27T10:07:54+09:00",
-      "updated_at": "2026-12-27T10:28:01+09:00",
+      "updated_at": "2026-12-27T10:35:40+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
@@ -72,15 +72,15 @@
         },
         {
           "label": "ページ作成",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-27T10:28:01+09:00"
+          "state": "done",
+          "detail": "ページ3案",
+          "updated_at": "2026-12-27T10:35:40+09:00"
         },
         {
           "label": "ノート整理",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-27T10:35:40+09:00"
         }
       ]
     },
