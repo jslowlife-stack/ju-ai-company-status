@@ -60,7 +60,7 @@
       "dept": "",
       "state": "working",
       "started_at": "2026-12-27T10:07:54+09:00",
-      "updated_at": "2026-12-27T10:35:40+09:00",
+      "updated_at": "2026-12-27T10:38:24+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
@@ -78,9 +78,9 @@
         },
         {
           "label": "ノート整理",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-27T10:35:40+09:00"
+          "state": "done",
+          "detail": "ノート整理・ギャラリー更新",
+          "updated_at": "2026-12-27T10:38:24+09:00"
         }
       ]
     },
