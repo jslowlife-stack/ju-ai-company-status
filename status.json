@@ -51,6 +51,40 @@
   ],
   "jobs": [
     {
+      "id": "design-1227-claude",
+      "engine": "claude",
+      "commander": "チャンサン",
+      "project": "デザイン研究",
+      "title": "週1デザイン研究: 日本語タイポグラフィ",
+      "summary": "",
+      "dept": "",
+      "state": "working",
+      "started_at": "2026-12-27T10:07:54+09:00",
+      "updated_at": "2026-12-27T10:07:54+09:00",
+      "finished_at": "",
+      "result": "",
+      "steps": [
+        {
+          "label": "研究周回",
+          "state": "working",
+          "detail": "",
+          "updated_at": "2026-12-27T10:07:54+09:00"
+        },
+        {
+          "label": "ページ作成",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "ノート整理",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        }
+      ]
+    },
+    {
       "id": "codex-design-20261226",
       "engine": "gpt",
       "commander": "チャンサン",
