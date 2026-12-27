@@ -60,21 +60,21 @@
       "dept": "",
       "state": "working",
       "started_at": "2026-12-27T10:07:54+09:00",
-      "updated_at": "2026-12-27T10:07:54+09:00",
+      "updated_at": "2026-12-27T10:28:01+09:00",
       "finished_at": "",
       "result": "",
       "steps": [
         {
           "label": "研究周回",
-          "state": "working",
-          "detail": "",
-          "updated_at": "2026-12-27T10:07:54+09:00"
+          "state": "done",
+          "detail": "研究6周",
+          "updated_at": "2026-12-27T10:28:01+09:00"
         },
         {
           "label": "ページ作成",
-          "state": "waiting",
+          "state": "working",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2026-12-27T10:28:01+09:00"
         },
         {
           "label": "ノート整理",
