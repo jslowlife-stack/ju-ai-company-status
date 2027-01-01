@@ -8,9 +8,9 @@
     },
     {
       "id": "x",
-      "state": "done",
-      "task": "今夜のX投稿案",
-      "updated_at": "2027-01-01T21:21:36+09:00"
+      "state": "working",
+      "task": "夜の投稿案チェック",
+      "updated_at": "2027-01-01T21:22:01+09:00"
     },
     {
       "id": "note",
