@@ -32,9 +32,9 @@
     },
     {
       "id": "app",
-      "state": "done",
-      "task": "本宮山ランキング試作",
-      "updated_at": "2027-01-01T18:27:50+09:00"
+      "state": "working",
+      "task": "本宮山ランキング 利用ルールとQC修正",
+      "updated_at": "2027-01-01T18:38:16+09:00"
     },
     {
       "id": "azumanoma",
