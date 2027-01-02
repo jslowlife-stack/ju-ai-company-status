@@ -51,6 +51,64 @@
   ],
   "jobs": [
     {
+      "id": "design-research-2027-01-02-codex",
+      "engine": "gpt",
+      "commander": "チャンサン",
+      "project": "デザイン研究",
+      "title": "週次Webデザイン研究: グラスモーフィズム",
+      "summary": "Codexで1単元を深掘りし、ノートとサンプルページを作る",
+      "dept": "",
+      "state": "working",
+      "started_at": "2027-01-02T10:15:37+09:00",
+      "updated_at": "2027-01-02T10:15:37+09:00",
+      "finished_at": "",
+      "result": "",
+      "steps": [
+        {
+          "label": "歴史と事例",
+          "state": "working",
+          "detail": "",
+          "updated_at": "2027-01-02T10:15:37+09:00"
+        },
+        {
+          "label": "流行と現代化",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "実装の型",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "失敗と検証",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "サンプルページ",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "別案とギャラリー",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        },
+        {
+          "label": "ノート登録",
+          "state": "waiting",
+          "detail": "",
+          "updated_at": ""
+        }
+      ]
+    },
+    {
       "id": "design-1227-claude",
       "engine": "claude",
       "commander": "チャンサン",
