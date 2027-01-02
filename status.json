@@ -58,53 +58,53 @@
       "title": "週次Webデザイン研究: グラスモーフィズム",
       "summary": "Codexで1単元を深掘りし、ノートとサンプルページを作る",
       "dept": "",
-      "state": "working",
+      "state": "done",
       "started_at": "2027-01-02T10:15:37+09:00",
-      "updated_at": "2027-01-02T10:15:37+09:00",
-      "finished_at": "",
-      "result": "",
+      "updated_at": "2027-01-02T10:37:44+09:00",
+      "finished_at": "2027-01-02T10:37:44+09:00",
+      "result": "8周完了。ノート1本とサンプルページ4枚を作成",
       "steps": [
         {
           "label": "歴史と事例",
-          "state": "working",
+          "state": "done",
           "detail": "",
-          "updated_at": "2027-01-02T10:15:37+09:00"
+          "updated_at": "2027-01-02T10:37:44+09:00"
         },
         {
           "label": "流行と現代化",
-          "state": "waiting",
+          "state": "done",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2027-01-02T10:37:44+09:00"
         },
         {
           "label": "実装の型",
-          "state": "waiting",
+          "state": "done",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2027-01-02T10:37:44+09:00"
         },
         {
           "label": "失敗と検証",
-          "state": "waiting",
+          "state": "done",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2027-01-02T10:37:44+09:00"
         },
         {
           "label": "サンプルページ",
-          "state": "waiting",
+          "state": "done",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2027-01-02T10:37:44+09:00"
         },
         {
           "label": "別案とギャラリー",
-          "state": "waiting",
+          "state": "done",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2027-01-02T10:37:44+09:00"
         },
         {
           "label": "ノート登録",
-          "state": "waiting",
+          "state": "done",
           "detail": "",
-          "updated_at": ""
+          "updated_at": "2027-01-02T10:37:44+09:00"
         }
       ]
     },
